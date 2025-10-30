@@ -1,0 +1,6 @@
+framework module Pods_Elimination {
+  umbrella header "Pods-Elimination-umbrella.h"
+
+  export *
+  module * { export * }
+}
